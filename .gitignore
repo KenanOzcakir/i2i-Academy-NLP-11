@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Large generated output — anyone can recreate it by running the script
+outputs/sentiment_results.csv
+
+# Screenshots — kept locally, but not published to the repo
+screenshots/
+
+# Personal notes — not part of the submission
+SUBMISSION_NOTES.md

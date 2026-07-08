@@ -1,0 +1,9 @@
+========================================
+  SENTIMENT STATISTICS
+========================================
+  Dataset       : Women's Clothing E-Commerce Reviews
+  Total reviews : 22641
+  Positive      : 20210  (89.3%)
+  Negative      : 746  (3.3%)
+  Neutral       : 1685  (7.4%)
+========================================
